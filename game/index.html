@@ -16,8 +16,8 @@ const SNOW={langs:{"he": "עברית", "en": "English", "ar": "العربية", 
  try{if(!has(l))l=localStorage.getItem('snow.lang')}catch{}
  if(!has(l))l=SNOW.portal?'en':(navigator.languages||[]).map(x=>x.slice(0,2).replace('iw','he')).find(has)||'en';
  SNOW.lang=l;const rtl=l==='he'||l==='ar',h=document.documentElement;h.lang=l;h.dir=rtl?'rtl':'ltr';
- SNOW.css=new Promise(ok=>{const c=document.createElement('link');c.rel='stylesheet';c.href=(rtl?'rtl':'ltr')+'.css?e7d0f37f';c.onload=c.onerror=ok;document.head.append(c)});
- for(const u of ['three.min.js','lang/'+l+'.js?e7d0f37f']){const s=document.createElement('script');s.src=u;s.async=false;document.body.append(s)}
+ SNOW.css=new Promise(ok=>{const c=document.createElement('link');c.rel='stylesheet';c.href=(rtl?'rtl':'ltr')+'.css?32a094fc';c.onload=c.onerror=ok;document.head.append(c)});
+ for(const u of ['three.min.js','lang/'+l+'.js?32a094fc']){const s=document.createElement('script');s.src=u;s.async=false;document.body.append(s)}
 }
 </script>
 </body>
